@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+my-app/node_modules/
+
+# Production Builds
+dist/
+dist-ssr/
+my-app/dist/
+my-app/dist-ssr/
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+my-app/.env
+my-app/.env.*
+!my-app/.env.example
+
+# Local Agent & Workflow Artifacts
+.agent/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test credentials and Postman
+postman/
+my-app/postman/
+test_*.js
+swagger_spec.json
+
+# Editor and IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Scratch and Temporary files
+.vite/
+.vite-temp/
+*.tmp

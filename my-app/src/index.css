@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+html, body, #root {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #f8f9fa;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #071437;
+  overflow-x: hidden;
+  padding-right: 0px !important;
+}
+
+body {
+  padding-right: 0px !important;
+}
+
+input, button, select, textarea {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Table Action Buttons: View, Edit, Delete */
+.action-icon,
+.action-delete,
+button.action-icon,
+button.action-delete {
+  width: 30px !important;
+  height: 30px !important;
+  min-width: 30px !important;
+  border-radius: 8px !important;
+  color: #596279 !important;
+  background-color: transparent !important;
+  transition: all 0.15s ease !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  cursor: pointer !important;
+}
+
+.action-icon svg path,
+.action-icon path,
+.action-delete svg path,
+.action-delete path {
+  fill: #596279 !important;
+  transition: fill 0.15s ease !important;
+}
+
+/* Hover state: orange icon (#DB5942), transparent background */
+.action-icon:hover,
+.action-delete:hover,
+button.action-icon:hover,
+button.action-delete:hover {
+  color: #DB5942 !important;
+  background-color: transparent !important;
+}
+
+.action-icon:hover svg path,
+.action-icon:hover path,
+.action-delete:hover svg path,
+.action-delete:hover path,
+.action-icon[title*="Delete"]:hover path,
+.action-icon[title*="Delete"]:hover svg path,
+button[title*="Delete"]:hover svg path,
+button[aria-label*="Delete"]:hover svg path {
+  fill: #DB5942 !important;
+}
+
+/* Active / Clicked state: solid orange background 30x30 (#DB5942), white icon (#ffffff) */
+.action-icon:active,
+.action-icon.active,
+.action-delete:active,
+.action-delete.active,
+button.action-icon:active,
+button.action-icon.active,
+button.action-delete:active,
+button.action-delete.active {
+  background-color: #DB5942 !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
+}
+
+.action-icon:active svg path,
+.action-icon:active path,
+.action-icon.active svg path,
+.action-icon.active path,
+.action-delete:active svg path,
+.action-delete:active path,
+.action-delete.active svg path,
+.action-delete.active path,
+button.action-icon:active svg path,
+button.action-delete:active svg path {
+  fill: #ffffff !important;
+}
